@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pagina de eventos</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main class="container">
+    <h1 class="title">Pagina de eventos</h1>
+    <p class="subtitle">8 tarjetas • 8 eventos diferentes</p>
+
+    <section class="grid">
+      <!-- 1 CONTEXTMENU -->
+      <article class="card c1" id="ctxCard">
+        <h2>Menu oculto</h2>
+        <p>Click derecho <span>(contextmenu)</span></p>
+        <div class="mini" id="ctxRes">Haz click derecho aquí 🕵️‍♀️</div>
+      </article>
+
+      <!-- 2 WHEEL -->
+      <article class="card c2" id="wheelCard">
+        <h2>Rueda magica</h2>
+        <p>Ruedita del mouse <span>(wheel)</span></p>
+        <div class="mini" id="wheelRes">Usa la ruedita encima de esta tarjeta 🌀</div>
+      </article>
+
+      <!-- 3 INPUT -->
+      <article class="card c3">
+        <h2>Detector de letras</h2>
+        <p>Escritura en vivo <span>(input)</span></p>
+        <input class="input" id="inLive" placeholder="Escribe aquí..." />
+        <div class="mini" id="inRes">Caracteres: 0</div>
+      </article>
+
+      <!-- 4 KEYUP -->
+      <article class="card c4">
+        <h2>Liberar tecla</h2>
+        <p>Soltar tecla <span>(keyup)</span></p>
+        <input class="input" id="keyUpIn" placeholder="Escribe y suelta teclas..." />
+        <div class="mini" id="keyUpRes">Última tecla: —</div>
+      </article>
+
+      <!-- 5 COPY -->
+      <article class="card c5">
+        <h2>Aviso de copia exitosa</h2>
+        <p>Copiar texto <span>(copy)</span></p>
+        <p id="copyText" class="copyme" tabindex="0">
+          Copia esta frase (Ctrl/Cmd + C) para activar el evento.
+        </p>
+        <div class="mini" id="copyRes">Nada copiado aún</div>
+      </article>
+
+      <!-- 6 PASTE -->
+      <article class="card c6">
+        <h2>Detectar pegado de texto</h2>
+        <p>Pegar contenido <span>(paste)</span></p>
+        <input class="input" id="pasteIn" placeholder="Pega algo aquí (Ctrl/Cmd + V)..." />
+        <div class="mini" id="pasteRes">Aún no has pegado nada</div>
+      </article>
+
+      <!-- 7 DRAG & DROP -->
+      <article class="card c7">
+        <h2>Teletrasportar</h2>
+        <p>Arrastrar y soltar <span>(dragstart / drop)</span></p>
+        <div class="dd">
+          <div id="chip" class="chip" draggable="true">ARRÁSTRAME</div>
+          <div id="drop" class="drop">SUELTA AQUÍ</div>
+        </div>
+        <div class="mini" id="ddRes">Esperando…</div>
+      </article>
+
+      <!-- 8 RESIZE -->
+      <article class="card c8">
+        <h2>Cambio de tamaño</h2>
+        <p>Cambiar tamaño ventana <span>(resize)</span></p>
+        <div class="mini" id="resizeRes">Ancho: — | Alto: —</div>
+      </article>
+    </section>
+
+    <footer class="foot">By Arelyyy 😗</footer>
+  </main>
+
+  <script src="./script.js"></script>
+</body>
+</html>
